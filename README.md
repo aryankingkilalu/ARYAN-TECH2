@@ -1,127 +1,107 @@
-<div align="center">
-  <img src="https://res.cloudinary.com/dqxlb29uz/image/upload/v1782583438/bwm_uploads/media-1782583438533.jpg" width="300">
+🚀 ARYAN-X BOT
 
-# 🚀 ARYAN-X BOT
-### Powerful WhatsApp Multi Device Bot
+<div align="center"><img src="https://res.cloudinary.com/dqxlb29uz/image/upload/v1782583438/bwm_uploads/media-1782583438533.jpg" width="250"/>⚡ Powerful WhatsApp Multi Device Bot
 
 <p align="center">
-<a href="#"><img title="Author" src="https://img.shields.io/badge/Author-AryanX-red.svg?style=for-the-badge&logo=github"></a>
-<a href="#"><img title="Version" src="https://img.shields.io/badge/Version-3.0-blue.svg?style=for-the-badge"></a>
-<a href="#"><img title="Status" src="https://img.shields.io/badge/Status-Active-green.svg?style=for-the-badge"></a>
-</p>
+<img src="https://img.shields.io/badge/Version-v3.0-blue?style=for-the-badge">
+<img src="https://img.shields.io/badge/Status-Online-green?style=for-the-badge">
+<img src="https://img.shields.io/badge/Platform-Heroku-purple?style=for-the-badge">
+<img src="https://img.shields.io/badge/Maintained-Yes-red?style=for-the-badge">
+</p>Fast • Secure • Stable • Powerful
+
+</div>---
+
+✨ Main Features
+
+- 🤖 Auto Reply
+- 🛡 Anti Delete
+- 🔗 Anti Link
+- 🎵 Music Downloader
+- 📥 Video Downloader
+- 🎭 Sticker Creator
+- 👑 Group Management
+- 🧠 AI Commands
+- 🎮 Fun Commands
+- ⚙ Owner Commands
+- 🚀 Unlimited Panel Access
 
 ---
 
-✨ Fast | Secure | Powerful | Easy Deploy
+🔑 Get Session ID
 
-</div>
+Generate your Session ID from official pair site:
 
-## 🌟 Features
-
-✔ Group Management  
-✔ Auto Sticker  
-✔ Anti Delete  
-✔ Anti Link  
-✔ Auto Reply  
-✔ Downloader Commands  
-✔ Search Commands  
-✔ AI Commands  
-✔ Fun Commands  
-✔ Owner Commands  
-✔ Unlimited Panel Support  
+<a href="https://aryanpair-624b805c7875.herokuapp.com/">
+<img src="https://img.shields.io/badge/GET_SESSION_ID-CLICK_HERE-success?style=for-the-badge&logo=whatsapp">
+</a>Copy the generated Session ID and paste it inside your config.
 
 ---
 
-## 🔗 Pair Code Website
+⚙ Environment Variables
 
-Get your session ID here:
+Create ".env" file:
 
-<a href="https://aryanl-defa7865eb7b.herokuapp.com/pair"><img src="https://img.shields.io/badge/PAIR_CODE-CLICK_HERE-blue?style=for-the-badge&logo=whatsapp"></a>
-
----
-
-## 📥 Fork Repository
-
-Click below to fork:
-
-<a href="https://github.com/aryankingkilalu/ARYAN-MD/fork"><img src="https://img.shields.io/badge/FORK_REPO-red?style=for-the-badge&logo=github"></a>
+SESSION_ID=your_session_id
+OWNER_NUMBER=255772336513
+PREFIX=.
+BOT_NAME=ARYAN-X
+MODE=public
 
 ---
 
-## 🚀 Deploy on Heroku
+📥 Fork Repo
 
-Deploy easily on Heroku:
+<a href="https://github.com/aryankingkilalu/ARYAN-MD/fork">
+<img src="https://img.shields.io/badge/FORK_REPOSITORY-red?style=for-the-badge&logo=github">
+</a>---
 
-<a href="https://dashboard.heroku.com/new?template=https://github.com/aryankingkilalu/ARYAN-MD"><img src="https://img.shields.io/badge/DEPLOY-HEROKU-purple?style=for-the-badge&logo=heroku"></a>
+🚀 Deploy on Heroku
 
-### Heroku Setup:
+One click deploy:
 
-```bash
+<a href="https://dashboard.heroku.com/new?template=https://github.com/aryankingkilalu/ARYAN-MD">
+<img src="https://img.shields.io/badge/DEPLOY_TO_HEROKU-purple?style=for-the-badge&logo=heroku">
+</a>---
+
+🛠 Manual Deployment
+
+git clone https://github.com/aryankingkilalu/ARYAN-MD
+cd ARYAN-MD
+npm install
+npm start
+
+---
+
+📂 Heroku Setup
+
 heroku create
 git init
 heroku git:remote -a your-app-name
 git add .
 git commit -m "first deploy"
 git push heroku main
-```
 
-Heroku worker setup commonly uses a `Procfile` and `worker: node index.js` pattern for bots. 0 1
-
----
-
-## ⚙️ Environment Variables
-
-Create `.env` file and add:
-
-```env
-SESSION_ID=your_session_id
-OWNER_NUMBER=255xxxxxxxxx
-PREFIX=.
-BOT_NAME=ARYAN-X
-```
+Heroku app URLs now commonly use the "appname-randomid.herokuapp.com" format for newer apps.
 
 ---
 
-## 📦 Install Locally
+👑 Developer
 
-```bash
-git clone https://github.com/aryankingkilalu/ARYAN-MD
-cd ARYAN-MD
-npm install
-npm start
-```
+ARYAN-X TECH
+
+📞 WhatsApp: +255772336513
 
 ---
 
-## 🛠 Support
-
-For help or bug reports:
-
-📩 WhatsApp: +255772336513
-
----
-
-## 👑 Developer
-
-**ARYAN-X TECH**
-
-```txt
-Power Beyond Limits ⚡
-```
-
----
-
-## ⚠ Disclaimer
+⚠ Disclaimer
 
 This bot is made for educational purposes only.
-Misuse is your responsibility.
+Use responsibly.
 
 ---
 
-<div align="center">
+<div align="center">⭐ Star this repo if you like the project.
 
-⭐ Star this repo if you like it.
-
-POWERED BY ARYAN-X TECH 🚀
+POWERED BY ARYAN-X TECH ⚡
 
 </div>
